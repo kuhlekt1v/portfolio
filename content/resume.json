@@ -1,7 +1,6 @@
 
 {
-
-  "about": "Hey! I'm Cody—a senior full stack developer with {{azureYears}} years experience building scalable Azure applications and {{manufacturingYears}} years in manufacturing. I love bridging business and technical teams, turning complex requirements into real solutions, and leading projects that streamline workflows, cut costs, and boost quality.",
+  "about": "Hey! I'm Cody- a Senior Full Stack Developer & Technical Lead with {{azureYears}} years experience building scalable cloud applications on Azure and {{manufacturingYears}} years experience delivering software in manufacturing environments. I work across C#, Java, Python, TypeScript (React & Angular), and SQL, leading teams through the full software lifecycle. I love bridging business and technical teams, turning complex requirements into real solutions, and mentoring engineers along the way. My work spans enterprise MES platforms, real-time ETL data pipelines, and cross-platform apps—streamlining workflows, cutting costs, and boosting quality.",
   "azureStartYear": 2020,
   "manufacturingStartYear": 2017,
   "experience": [
@@ -11,14 +10,16 @@
       "date": "January 2025 - Present",
       "location": "Connecticut/Remote",
       "details": [
-        "Supported the Solumina Manufacturing Execution System (MES), standardizing workflows and documentation through the MES Center of Excellence.",
-        "Built and maintained Python-based ETL pipelines for RCVS dashboards, enabling senior leadership to track material flow from forging to machining.",
+        "Lead full stack development across Java, React, Python, SQL, and Azure, owning implementation and production releases for Solumina MES and supporting platforms.",
+        "Serve as technical lead for a distributed team: define technical direction, break down epics into actionable stories, review code, perform deployments, and remove delivery blockers.",
+        "Built and maintained Python-based ETL pipelines powering RCVS executive dashboards, enabling real-time material flow visibility from forging to machining.",
         "Co-led the MES 2.0 DevOps process mapping initiative earning CORE Champion certification and delivering Agile documentation, role matrices, and cross-team workflows.",
         "Improved CI/CD and Agile adoption for the Solumina G8 platform, designing automated deployment processes with GitHub and Jira.",
-        "Maintained and expanded MES onboarding experience with SDK setup guides, CI/CD templates, and best practices documentation.",
-        "Supported the OACIS public-facing landing page with ReactJS, mentoring junior developers through code reviews and pair programming."
+        "Established team onboarding standards with SDK setup guides, CI/CD templates, and engineering best practices documentation.",
+        "Supported and enhanced a public-facing OACIS React application; mentored junior developers through code reviews, technical coaching, and pair programming."
       ],
         "tags": [
+          "Java",
           "Python",
           "ReactJS",
           "GitHub",
@@ -55,7 +56,7 @@
         "Engineered Python ETL solutions for raw machine data, optimizing formats for OLAP and cloud storage.",
         "Achieved measurable results: reduced machining cycle time by 4.4 hours per part across 43 machines driving $574K annual savings."
       ],
-      "tags": ["Azure", ".NET Core", "ReactJS", "Python"]
+      "tags": ["Azure", "C#", "ReactJS", "Python"]
     },
     {
       "company": "Toolio Rentals",
